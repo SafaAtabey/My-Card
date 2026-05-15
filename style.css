@@ -1,0 +1,30 @@
+body{
+    margin: 20px;
+}
+.img{
+    width: 150px;
+    border: 2px solid #280004;
+    border-radius: 10px;
+}
+.card{
+    box-shadow: 2px 2px #706d46;
+    padding: 20px;
+    width: 400px;
+    background-color: #CCC9A1;
+    display: flex;
+    justify-content: center;
+    margin: 0px auto;;
+    border-bottom: 7px solid #D5715D;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.text{
+    margin-left: 20px;
+    text-align: center;
+    font-family: Copperplate;
+    text-shadow: 2px 2px #98945e;
+}
+.card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+  }
